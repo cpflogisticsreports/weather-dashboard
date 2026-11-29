@@ -2,10 +2,10 @@
   "meta": {
     "source": "PAGASA (auto-parsed)",
     "bulletin_title": "PAGASA Daily Weather Forecast",
-    "issued_at": "2026-11-29T04:00:00+08:00",
+    "issued_at": "2026-11-29T16:00:00+08:00",
     "valid_until": "",
     "next_update": "",
-    "generated_at": "2026-11-29T10:29:15+08:00",
+    "generated_at": "2026-11-29T18:53:32+08:00",
     "prepared_by": "Automated (fetch_pagasa.py) — verify against official PAGASA daily forecast",
     "bulletin_url": "https://www.pagasa.dost.gov.ph/tropical-cyclone/severe-weather-bulletin"
   },
@@ -47,8 +47,8 @@
   "forecast": {
     "synopsis": "Northeast Monsoon affecting Northern and Central Luzon. Easterlies affecting the rest of the country.",
     "regions": [
-      "Cagayan Valley, Apayao, Kalinga, Mountain Province, and Aurora",
-      "Bicol Region, Eastern Visayas, Quezon, Dinagat Islands, and Surigao del Norte",
+      "Cagayan Valley, Apayao, Kalinga, Mountain Province, Ifugao, and Aurora",
+      "Bicol Region, Eastern Visayas, Quezon, Dinagat Islands, Surigao del Norte, and Surigao del Sur",
       "Ilocos Region, the rest of Cordillera Administrative Region, and the rest of Central Luzon",
       "Metro Manila and the rest of the country"
     ],
@@ -56,13 +56,13 @@
     "wind_hazard": "",
     "conditions": [
       {
-        "place": "Cagayan Valley, Apayao, Kalinga, Mountain Province, and Aurora",
+        "place": "Cagayan Valley, Apayao, Kalinga, Mountain Province, Ifugao, and Aurora",
         "condition": "Cloudy skies with rains",
         "cause": "Northeast Monsoon",
         "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
       },
       {
-        "place": "Bicol Region, Eastern Visayas, Quezon, Dinagat Islands, and Surigao del Norte",
+        "place": "Bicol Region, Eastern Visayas, Quezon, Dinagat Islands, Surigao del Norte, and Surigao del Sur",
         "condition": "Cloudy skies with scattered rains and thunderstorms",
         "cause": "Easterlies",
         "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
@@ -160,8 +160,8 @@
     ],
     "change_log": [
       {
-        "time": "2026-11-29T10:29:15+08:00",
-        "entry": "Auto-check at 2026-11-29T10:29:15+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
+        "time": "2026-11-29T18:53:32+08:00",
+        "entry": "Auto-check at 2026-11-29T18:53:32+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
       }
     ]
   }
