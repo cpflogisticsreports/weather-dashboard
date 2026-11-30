@@ -2,10 +2,10 @@
   "meta": {
     "source": "PAGASA (auto-parsed)",
     "bulletin_title": "PAGASA Daily Weather Forecast",
-    "issued_at": "2026-11-30T04:00:00+08:00",
+    "issued_at": "2026-11-30T16:00:00+08:00",
     "valid_until": "",
     "next_update": "",
-    "generated_at": "2026-11-30T09:21:32+08:00",
+    "generated_at": "2026-11-30T18:22:29+08:00",
     "prepared_by": "Automated (fetch_pagasa.py) — verify against official PAGASA daily forecast",
     "bulletin_url": "https://www.pagasa.dost.gov.ph/tropical-cyclone/severe-weather-bulletin"
   },
@@ -21,7 +21,7 @@
   "cyclone": {},
   "tcws": [],
   "rainfall": {
-    "outlook": "Northeast Monsoon affecting Northern and Central Luzon. Shear Line affecting Southern Luzon. Easterlies affecting the rest of the country",
+    "outlook": "Shear Line affecting Central and Southern Luzon. Northeast Monsoon affecting Northern Luzon. Easterlies affecting the rest of the country.",
     "warning_level": "Heavy",
     "warnings": [],
     "habagat_affected": [
@@ -31,7 +31,7 @@
   },
   "thunderstorm": {
     "active": true,
-    "advisory": "Northeast Monsoon affecting Northern and Central Luzon. Shear Line affecting Southern Luzon. Easterlies affecting the rest of the country",
+    "advisory": "Shear Line affecting Central and Southern Luzon. Northeast Monsoon affecting Northern Luzon. Easterlies affecting the rest of the country.",
     "areas": []
   },
   "gale_warning": {
@@ -45,10 +45,10 @@
     "risk_level": ""
   },
   "forecast": {
-    "synopsis": "Northeast Monsoon affecting Northern and Central Luzon. Shear Line affecting Southern Luzon. Easterlies affecting the rest of the country",
+    "synopsis": "Shear Line affecting Central and Southern Luzon. Northeast Monsoon affecting Northern Luzon. Easterlies affecting the rest of the country.",
     "regions": [
-      "Metro Manila, Central Luzon, CALABARZON, Marinduque, Oriental Mindoro, Occidental Mindoro, and Camarines Norte",
-      "Eastern Visayas, Caraga, and the rest of Bicol Region",
+      "Metro Manila, Central Luzon, CALABARZON, Bicol Region, Oriental Mindoro, Occidental Mindoro, Marinduque, Romblon, and Northern Samar",
+      "Caraga, Davao Oriental, and the rest of Eastern Visayas",
       "Batanes, Cagayan, and Isabela",
       "Ilocos Region, Cordillera Administrative Region, and the rest of Cagayan Valley",
       "The rest of the country"
@@ -57,13 +57,13 @@
     "wind_hazard": "",
     "conditions": [
       {
-        "place": "Metro Manila, Central Luzon, CALABARZON, Marinduque, Oriental Mindoro, Occidental Mindoro, and Camarines Norte",
+        "place": "Metro Manila, Central Luzon, CALABARZON, Bicol Region, Oriental Mindoro, Occidental Mindoro, Marinduque, Romblon, and Northern Samar",
         "condition": "Cloudy skies with scattered rains and isolated thunderstorms",
         "cause": "Shear Line",
         "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
       },
       {
-        "place": "Eastern Visayas, Caraga, and the rest of Bicol Region",
+        "place": "Caraga, Davao Oriental, and the rest of Eastern Visayas",
         "condition": "Cloudy skies with scattered rains and thunderstorms",
         "cause": "Easterlies",
         "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
@@ -94,7 +94,7 @@
   "cpf": {
     "operational_status": "",
     "dispatch_action": "",
-    "executive_summary": "Weather advisory in effect. Northeast Monsoon affecting Northern and Central Luzon. Shear Line affecting Southern Luzon. Easterlies affecting the rest of the country Plan deliveries with normal caution; validate road conditions in rain-prone corridors before dispatch.",
+    "executive_summary": "Weather advisory in effect. Shear Line affecting Central and Southern Luzon. Northeast Monsoon affecting Northern Luzon. Easterlies affecting the rest of the country. Plan deliveries with normal caution; validate road conditions in rain-prone corridors before dispatch.",
     "priority_routes": [],
     "risk_matrix": [],
     "contractor_advisory": "",
@@ -167,8 +167,8 @@
     ],
     "change_log": [
       {
-        "time": "2026-11-30T09:21:32+08:00",
-        "entry": "Auto-check at 2026-11-30T09:21:32+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
+        "time": "2026-11-30T18:22:29+08:00",
+        "entry": "Auto-check at 2026-11-30T18:22:29+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
       }
     ]
   }
