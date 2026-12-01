@@ -2,10 +2,10 @@
   "meta": {
     "source": "PAGASA (auto-parsed)",
     "bulletin_title": "PAGASA Daily Weather Forecast",
-    "issued_at": "2026-12-01T04:00:00+08:00",
+    "issued_at": "2026-12-01T16:00:00+08:00",
     "valid_until": "",
     "next_update": "",
-    "generated_at": "2026-12-01T07:34:40+08:00",
+    "generated_at": "2026-12-01T20:15:42+08:00",
     "prepared_by": "Automated (fetch_pagasa.py) — verify against official PAGASA daily forecast",
     "bulletin_url": "https://www.pagasa.dost.gov.ph/tropical-cyclone/severe-weather-bulletin"
   },
@@ -21,7 +21,7 @@
   "cyclone": {},
   "tcws": [],
   "rainfall": {
-    "outlook": "Shear Line affecting Central and Southern Luzon. Northeast Monsoon affecting Northern Luzon. Easterlies affecting the rest of the country.",
+    "outlook": "Shear Line affecting Central Luzon. Easterlies affecting Southern Luzon and Visayas. Northeast Monsoon affecting Northern Luzon.",
     "warning_level": "Heavy",
     "warnings": [],
     "habagat_affected": [
@@ -31,7 +31,7 @@
   },
   "thunderstorm": {
     "active": true,
-    "advisory": "Shear Line affecting Central and Southern Luzon. Northeast Monsoon affecting Northern Luzon. Easterlies affecting the rest of the country.",
+    "advisory": "Shear Line affecting Central Luzon. Easterlies affecting Southern Luzon and Visayas. Northeast Monsoon affecting Northern Luzon.",
     "areas": []
   },
   "gale_warning": {
@@ -45,10 +45,11 @@
     "risk_level": ""
   },
   "forecast": {
-    "synopsis": "Shear Line affecting Central and Southern Luzon. Northeast Monsoon affecting Northern Luzon. Easterlies affecting the rest of the country.",
+    "synopsis": "Shear Line affecting Central Luzon. Easterlies affecting Southern Luzon and Visayas. Northeast Monsoon affecting Northern Luzon.",
     "regions": [
-      "Metro Manila, Central Luzon, CALABARZON, Bicol Region, Oriental Mindoro, Occidental Mindoro, Marinduque, Romblon, and Northern Samar",
-      "Caraga, Davao Region, and the rest of Eastern Visayas",
+      "Metro Manila, Central Luzon, Laguna, Rizal, and Quezon",
+      "Bicol Region and Eastern Visayas",
+      "Caraga, Davao Region, Misamis Oriental, and Camiguin",
       "Batanes, Cagayan, and Isabela",
       "Ilocos Region, Cordillera Administrative Region, and the rest of Cagayan Valley",
       "The rest of the country"
@@ -57,15 +58,21 @@
     "wind_hazard": "",
     "conditions": [
       {
-        "place": "Metro Manila, Central Luzon, CALABARZON, Bicol Region, Oriental Mindoro, Occidental Mindoro, Marinduque, Romblon, and Northern Samar",
+        "place": "Metro Manila, Central Luzon, Laguna, Rizal, and Quezon",
         "condition": "Cloudy skies with scattered rains and isolated thunderstorms",
         "cause": "Shear Line",
         "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
       },
       {
-        "place": "Caraga, Davao Region, and the rest of Eastern Visayas",
+        "place": "Bicol Region and Eastern Visayas",
         "condition": "Cloudy skies with scattered rains and thunderstorms",
         "cause": "Easterlies",
+        "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
+      },
+      {
+        "place": "Caraga, Davao Region, Misamis Oriental, and Camiguin",
+        "condition": "Cloudy skies with scattered rains and thunderstorms",
+        "cause": "Intertropical Convergence Zone",
         "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
       },
       {
@@ -94,7 +101,7 @@
   "cpf": {
     "operational_status": "",
     "dispatch_action": "",
-    "executive_summary": "Weather advisory in effect. Shear Line affecting Central and Southern Luzon. Northeast Monsoon affecting Northern Luzon. Easterlies affecting the rest of the country. Plan deliveries with normal caution; validate road conditions in rain-prone corridors before dispatch.",
+    "executive_summary": "Weather advisory in effect. Shear Line affecting Central Luzon. Easterlies affecting Southern Luzon and Visayas. Northeast Monsoon affecting Northern Luzon. Plan deliveries with normal caution; validate road conditions in rain-prone corridors before dispatch.",
     "priority_routes": [],
     "risk_matrix": [],
     "contractor_advisory": "",
@@ -167,8 +174,8 @@
     ],
     "change_log": [
       {
-        "time": "2026-12-01T07:34:40+08:00",
-        "entry": "Auto-check at 2026-12-01T07:34:40+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
+        "time": "2026-12-01T20:15:42+08:00",
+        "entry": "Auto-check at 2026-12-01T20:15:42+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
       }
     ]
   }
