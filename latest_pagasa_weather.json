@@ -2,10 +2,10 @@
   "meta": {
     "source": "PAGASA (auto-parsed)",
     "bulletin_title": "PAGASA Daily Weather Forecast",
-    "issued_at": "2026-12-05T04:00:00+08:00",
+    "issued_at": "2026-12-05T16:00:00+08:00",
     "valid_until": "",
     "next_update": "",
-    "generated_at": "2026-12-05T14:57:00+08:00",
+    "generated_at": "2026-12-06T00:10:03+08:00",
     "prepared_by": "Automated (fetch_pagasa.py) — verify against official PAGASA daily forecast",
     "bulletin_url": "https://www.pagasa.dost.gov.ph/tropical-cyclone/severe-weather-bulletin"
   },
@@ -21,7 +21,7 @@
   "cyclone": {},
   "tcws": [],
   "rainfall": {
-    "outlook": "At 3:00 AM today, the Low Pressure Area (LPA) was estimated based on all available data at 285 km West of Puerto Princesa City, Palawan (10.2°N, 116.2°E). Easterlies affecting the rest of the country.",
+    "outlook": "Easterlies affecting the country.",
     "warning_level": "Heavy",
     "warnings": [],
     "habagat_affected": [],
@@ -29,7 +29,7 @@
   },
   "thunderstorm": {
     "active": true,
-    "advisory": "At 3:00 AM today, the Low Pressure Area (LPA) was estimated based on all available data at 285 km West of Puerto Princesa City, Palawan (10.2°N, 116.2°E). Easterlies affecting the rest of the country.",
+    "advisory": "Easterlies affecting the country.",
     "areas": []
   },
   "gale_warning": {
@@ -43,23 +43,16 @@
     "risk_level": ""
   },
   "forecast": {
-    "synopsis": "At 3:00 AM today, the Low Pressure Area (LPA) was estimated based on all available data at 285 km West of Puerto Princesa City, Palawan (10.2°N, 116.2°E). Easterlies affecting the rest of the country.",
+    "synopsis": "Easterlies affecting the country.",
     "regions": [
-      "Palawan",
-      "Caraga, Davao Region, Leyte, and Southern Leyte",
+      "Caraga, Davao Region, Samar, Eastern Samar, Leyte, and Southern Leyte",
       "Metro Manila and the rest of the country"
     ],
     "wind_outlook": [],
     "wind_hazard": "",
     "conditions": [
       {
-        "place": "Palawan",
-        "condition": "Cloudy skies with scattered rains and thunderstorms",
-        "cause": "LPA",
-        "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
-      },
-      {
-        "place": "Caraga, Davao Region, Leyte, and Southern Leyte",
+        "place": "Caraga, Davao Region, Samar, Eastern Samar, Leyte, and Southern Leyte",
         "condition": "Cloudy skies with scattered rains and thunderstorms",
         "cause": "Easterlies",
         "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
@@ -78,7 +71,7 @@
   "cpf": {
     "operational_status": "",
     "dispatch_action": "",
-    "executive_summary": "Weather advisory in effect. At 3:00 AM today, the Low Pressure Area (LPA) was estimated based on all available data at 285 km West of Puerto Princesa City, Palawan (10.2°N, 116.2°E). Easterlies affecting the rest of the country. Plan deliveries with normal caution; validate road conditions in rain-prone corridors before dispatch.",
+    "executive_summary": "Weather advisory in effect. Easterlies affecting the country. Plan deliveries with normal caution; validate road conditions in rain-prone corridors before dispatch.",
     "priority_routes": [],
     "risk_matrix": [],
     "contractor_advisory": "",
@@ -151,8 +144,8 @@
     ],
     "change_log": [
       {
-        "time": "2026-12-05T14:57:00+08:00",
-        "entry": "Auto-check at 2026-12-05T14:57:00+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
+        "time": "2026-12-06T00:10:03+08:00",
+        "entry": "Auto-check at 2026-12-06T00:10:03+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
       }
     ]
   }
