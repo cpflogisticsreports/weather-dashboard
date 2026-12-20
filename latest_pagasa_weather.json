@@ -2,10 +2,10 @@
   "meta": {
     "source": "PAGASA (auto-parsed)",
     "bulletin_title": "PAGASA Daily Weather Forecast",
-    "issued_at": "2026-12-20T16:00:00+08:00",
+    "issued_at": "2026-12-21T04:00:00+08:00",
     "valid_until": "",
     "next_update": "",
-    "generated_at": "2026-12-21T03:36:14+08:00",
+    "generated_at": "2026-12-21T06:52:17+08:00",
     "prepared_by": "Automated (fetch_pagasa.py) — verify against official PAGASA daily forecast",
     "bulletin_url": "https://www.pagasa.dost.gov.ph/tropical-cyclone/severe-weather-bulletin"
   },
@@ -21,7 +21,7 @@
   "cyclone": {},
   "tcws": [],
   "rainfall": {
-    "outlook": "Northeast Monsoon affecting Extreme Northern Luzon. Shear Line affecting the eastern section of Northern Luzon. Easterlies affecting the rest of the country.",
+    "outlook": "Shear Line affecting the eastern section of Northern Luzon. Northeast Monsoon affecting the rest of Northern Luzon. Easterlies affecting the rest of the country.",
     "warning_level": "Heavy",
     "warnings": [],
     "habagat_affected": [
@@ -31,7 +31,7 @@
   },
   "thunderstorm": {
     "active": true,
-    "advisory": "Northeast Monsoon affecting Extreme Northern Luzon. Shear Line affecting the eastern section of Northern Luzon. Easterlies affecting the rest of the country.",
+    "advisory": "Shear Line affecting the eastern section of Northern Luzon. Northeast Monsoon affecting the rest of Northern Luzon. Easterlies affecting the rest of the country.",
     "areas": []
   },
   "gale_warning": {
@@ -45,33 +45,40 @@
     "risk_level": ""
   },
   "forecast": {
-    "synopsis": "Northeast Monsoon affecting Extreme Northern Luzon. Shear Line affecting the eastern section of Northern Luzon. Easterlies affecting the rest of the country.",
+    "synopsis": "Shear Line affecting the eastern section of Northern Luzon. Northeast Monsoon affecting the rest of Northern Luzon. Easterlies affecting the rest of the country.",
     "regions": [
-      "Mainland Cagayan, Apayao, Isabela, Kalinga, Mountain Province, and Ifugao",
       "Batanes and Babuyan Islands",
-      "Aurora, Quezon, Camarines Norte, Camarines Sur, Catanduanes, Albay, Sorsogon, Northern Samar, and Eastern Samar",
+      "The rest of Cagayan Valley",
+      "Bicol Region, Aurora, Quezon, Marinduque, Romblon, Oriental Mindoro, Rizal, Laguna, Northern Samar, Eastern Samar, Dinagat Islands, and Surigao del Norte",
+      "Ilocos Region and Cordillera Administrative Region",
       "Metro Manila and the rest of the country"
     ],
     "wind_outlook": [],
     "wind_hazard": "",
     "conditions": [
       {
-        "place": "Mainland Cagayan, Apayao, Isabela, Kalinga, Mountain Province, and Ifugao",
-        "condition": "Cloudy skies with scattered rains and isolated thunderstorms",
-        "cause": "Shear Line",
-        "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
-      },
-      {
         "place": "Batanes and Babuyan Islands",
         "condition": "Cloudy skies with rains",
         "cause": "Northeast Monsoon",
+        "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
+      },
+      {
+        "place": "The rest of Cagayan Valley",
+        "condition": "Cloudy skies with scattered rains and isolated thunderstorms",
+        "cause": "Shear Line",
         "impact": "Possible flash flood or landslides due to moderate to at times heavy rains"
       },
       {
-        "place": "Aurora, Quezon, Camarines Norte, Camarines Sur, Catanduanes, Albay, Sorsogon, Northern Samar, and Eastern Samar",
+        "place": "Bicol Region, Aurora, Quezon, Marinduque, Romblon, Oriental Mindoro, Rizal, Laguna, Northern Samar, Eastern Samar, Dinagat Islands, and Surigao del Norte",
         "condition": "Cloudy skies with scattered rains and thunderstorms",
         "cause": "Easterlies",
         "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
+      },
+      {
+        "place": "Ilocos Region and Cordillera Administrative Region",
+        "condition": "Partly cloudy to cloudy skies with isolated light rains",
+        "cause": "Northeast Monsoon",
+        "impact": "No significant impact"
       },
       {
         "place": "Metro Manila and the rest of the country",
@@ -87,7 +94,7 @@
   "cpf": {
     "operational_status": "",
     "dispatch_action": "",
-    "executive_summary": "Weather advisory in effect. Northeast Monsoon affecting Extreme Northern Luzon. Shear Line affecting the eastern section of Northern Luzon. Easterlies affecting the rest of the country. Plan deliveries with normal caution; validate road conditions in rain-prone corridors before dispatch.",
+    "executive_summary": "Weather advisory in effect. Shear Line affecting the eastern section of Northern Luzon. Northeast Monsoon affecting the rest of Northern Luzon. Easterlies affecting the rest of the country. Plan deliveries with normal caution; validate road conditions in rain-prone corridors before dispatch.",
     "priority_routes": [],
     "risk_matrix": [],
     "contractor_advisory": "",
@@ -160,8 +167,8 @@
     ],
     "change_log": [
       {
-        "time": "2026-12-21T03:36:14+08:00",
-        "entry": "Auto-check at 2026-12-21T03:36:14+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
+        "time": "2026-12-21T06:52:17+08:00",
+        "entry": "Auto-check at 2026-12-21T06:52:17+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
       }
     ]
   }
