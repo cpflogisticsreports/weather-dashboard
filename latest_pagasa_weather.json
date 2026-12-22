@@ -2,10 +2,10 @@
   "meta": {
     "source": "PAGASA (auto-parsed)",
     "bulletin_title": "PAGASA Daily Weather Forecast",
-    "issued_at": "2026-12-22T16:00:00+08:00",
+    "issued_at": "2026-12-23T04:00:00+08:00",
     "valid_until": "",
     "next_update": "",
-    "generated_at": "2026-12-22T23:00:07+08:00",
+    "generated_at": "2026-12-23T04:46:05+08:00",
     "prepared_by": "Automated (fetch_pagasa.py) — verify against official PAGASA daily forecast",
     "bulletin_url": "https://www.pagasa.dost.gov.ph/tropical-cyclone/severe-weather-bulletin"
   },
@@ -21,7 +21,7 @@
   "cyclone": {},
   "tcws": [],
   "rainfall": {
-    "outlook": "Northeast Monsoon affecting the Extreme Northern Luzon. Easterlies affecting the rest of the country.",
+    "outlook": "Northeast Monsoon affecting Extreme Northern Luzon. Easterlies affecting the rest of the country.",
     "warning_level": "Heavy",
     "warnings": [],
     "habagat_affected": [
@@ -31,7 +31,7 @@
   },
   "thunderstorm": {
     "active": true,
-    "advisory": "Northeast Monsoon affecting the Extreme Northern Luzon. Easterlies affecting the rest of the country.",
+    "advisory": "Northeast Monsoon affecting Extreme Northern Luzon. Easterlies affecting the rest of the country.",
     "areas": []
   },
   "gale_warning": {
@@ -45,33 +45,26 @@
     "risk_level": ""
   },
   "forecast": {
-    "synopsis": "Northeast Monsoon affecting the Extreme Northern Luzon. Easterlies affecting the rest of the country.",
+    "synopsis": "Northeast Monsoon affecting Extreme Northern Luzon. Easterlies affecting the rest of the country.",
     "regions": [
-      "Batanes, Cagayan, and Apayao",
-      "Isabela, Aurora, and Quezon",
-      "Ilocos Norte",
+      "Batanes",
+      "Cagayan, Isabela, Aurora, and Quezon",
       "Metro Manila and the rest of the country"
     ],
     "wind_outlook": [],
     "wind_hazard": "",
     "conditions": [
       {
-        "place": "Batanes, Cagayan, and Apayao",
+        "place": "Batanes",
         "condition": "Cloudy skies with rains",
         "cause": "Northeast Monsoon",
         "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
       },
       {
-        "place": "Isabela, Aurora, and Quezon",
+        "place": "Cagayan, Isabela, Aurora, and Quezon",
         "condition": "Cloudy skies with scattered rains and thunderstorms",
         "cause": "Easterlies",
         "impact": "Possible flash floods or landslides due to moderate to at times heavy rains"
-      },
-      {
-        "place": "Ilocos Norte",
-        "condition": "Partly cloudy to cloudy skies with isolated light rains",
-        "cause": "Northeast Monsoon",
-        "impact": "No significant impact"
       },
       {
         "place": "Metro Manila and the rest of the country",
@@ -87,7 +80,7 @@
   "cpf": {
     "operational_status": "",
     "dispatch_action": "",
-    "executive_summary": "Weather advisory in effect. Northeast Monsoon affecting the Extreme Northern Luzon. Easterlies affecting the rest of the country. Plan deliveries with normal caution; validate road conditions in rain-prone corridors before dispatch.",
+    "executive_summary": "Weather advisory in effect. Northeast Monsoon affecting Extreme Northern Luzon. Easterlies affecting the rest of the country. Plan deliveries with normal caution; validate road conditions in rain-prone corridors before dispatch.",
     "priority_routes": [],
     "risk_matrix": [],
     "contractor_advisory": "",
@@ -160,8 +153,8 @@
     ],
     "change_log": [
       {
-        "time": "2026-12-22T23:00:07+08:00",
-        "entry": "Auto-check at 2026-12-22T23:00:07+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
+        "time": "2026-12-23T04:46:05+08:00",
+        "entry": "Auto-check at 2026-12-23T04:46:05+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
       }
     ]
   }
