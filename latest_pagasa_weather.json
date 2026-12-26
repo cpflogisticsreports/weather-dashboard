@@ -2,10 +2,10 @@
   "meta": {
     "source": "PAGASA (auto-parsed)",
     "bulletin_title": "PAGASA Daily Weather Forecast",
-    "issued_at": "2026-12-26T16:00:00+08:00",
+    "issued_at": "2026-12-27T04:00:00+08:00",
     "valid_until": "",
     "next_update": "",
-    "generated_at": "2026-12-27T00:36:41+08:00",
+    "generated_at": "2026-12-27T04:29:10+08:00",
     "prepared_by": "Automated (fetch_pagasa.py) — verify against official PAGASA daily forecast",
     "bulletin_url": "https://www.pagasa.dost.gov.ph/tropical-cyclone/severe-weather-bulletin"
   },
@@ -47,25 +47,32 @@
   "forecast": {
     "synopsis": "Northeast Monsoon affecting Luzon. Easterlies affecting the rest of the country.",
     "regions": [
-      "Batanes, Cagayan, Apayao, and Isabela",
-      "The rest of Cagayan Valley, the rest of Cordillera Administrative Region, and Aurora",
+      "Batanes, Cagayan, Isabela, Apayao, Ilocos Norte, Aurora, and Quezon",
+      "The rest of Cagayan Valley and the rest of Cordillera Administrative Region",
+      "Surigao del Norte, Surigao del Sur, and Davao Oriental",
       "Metro Manila and the rest of Luzon",
-      "Visayas and Mindanao"
+      "The rest of the country"
     ],
     "wind_outlook": [],
     "wind_hazard": "",
     "conditions": [
       {
-        "place": "Batanes, Cagayan, Apayao, and Isabela",
+        "place": "Batanes, Cagayan, Isabela, Apayao, Ilocos Norte, Aurora, and Quezon",
         "condition": "Cloudy skies with rains",
         "cause": "Northeast Monsoon",
         "impact": "Possible flash floods or landslides during moderate to at times heavy rains"
       },
       {
-        "place": "The rest of Cagayan Valley, the rest of Cordillera Administrative Region, and Aurora",
+        "place": "The rest of Cagayan Valley and the rest of Cordillera Administrative Region",
         "condition": "Cloudy skies with light rains",
         "cause": "Northeast Monsoon",
         "impact": "No significant impact"
+      },
+      {
+        "place": "Surigao del Norte, Surigao del Sur, and Davao Oriental",
+        "condition": "Cloudy skies with scattered rains and thunderstorms",
+        "cause": "Easterlies",
+        "impact": "Possible flash floods or landslides during moderate to at times heavy rains"
       },
       {
         "place": "Metro Manila and the rest of Luzon",
@@ -74,7 +81,7 @@
         "impact": "No significant impact"
       },
       {
-        "place": "Visayas and Mindanao",
+        "place": "The rest of the country",
         "condition": "Partly cloudy to cloudy skies with isolated rainshowers or thunderstorms",
         "cause": "Easterlies",
         "impact": "Possible flash floods or landslides during severe thunderstorms"
@@ -160,8 +167,8 @@
     ],
     "change_log": [
       {
-        "time": "2026-12-27T00:36:41+08:00",
-        "entry": "Auto-check at 2026-12-27T00:36:41+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
+        "time": "2026-12-27T04:29:10+08:00",
+        "entry": "Auto-check at 2026-12-27T04:29:10+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
       }
     ]
   }
