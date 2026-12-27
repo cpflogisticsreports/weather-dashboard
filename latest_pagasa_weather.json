@@ -2,10 +2,10 @@
   "meta": {
     "source": "PAGASA (auto-parsed)",
     "bulletin_title": "PAGASA Daily Weather Forecast",
-    "issued_at": "2026-12-27T16:00:00+08:00",
+    "issued_at": "2026-12-28T04:00:00+08:00",
     "valid_until": "",
     "next_update": "",
-    "generated_at": "2026-12-28T01:30:21+08:00",
+    "generated_at": "2026-12-28T05:33:28+08:00",
     "prepared_by": "Automated (fetch_pagasa.py) — verify against official PAGASA daily forecast",
     "bulletin_url": "https://www.pagasa.dost.gov.ph/tropical-cyclone/severe-weather-bulletin"
   },
@@ -47,8 +47,8 @@
   "forecast": {
     "synopsis": "Northeast Monsoon affecting Luzon. Easterlies affecting the rest of the country.",
     "regions": [
-      "Batanes, Cagayan, Isabela, Apayao, Aurora, Quezon, Camarines Norte, and Camarines Sur",
-      "Metro Manila, rest of Cagayan Valley, rest of Cordillera Administrative Region, rest of CALABARZON, Nueva Ecija, and Bulacan",
+      "Cagayan Valley, Apayao, Aurora, Quezon, and Camarines Norte",
+      "Metro Manila, rest of Cordillera Administrative Region, rest of CALABARZON, Nueva Ecija, Bulacan, Marinduque, and Oriental Mindoro",
       "Caraga and Davao Region",
       "The rest of Luzon",
       "The rest of the country"
@@ -57,13 +57,13 @@
     "wind_hazard": "",
     "conditions": [
       {
-        "place": "Batanes, Cagayan, Isabela, Apayao, Aurora, Quezon, Camarines Norte, and Camarines Sur",
+        "place": "Cagayan Valley, Apayao, Aurora, Quezon, and Camarines Norte",
         "condition": "Cloudy skies with rains",
         "cause": "Northeast Monsoon",
         "impact": "Possible flash floods or landslides during moderate to at times heavy rains"
       },
       {
-        "place": "Metro Manila, rest of Cagayan Valley, rest of Cordillera Administrative Region, rest of CALABARZON, Nueva Ecija, and Bulacan",
+        "place": "Metro Manila, rest of Cordillera Administrative Region, rest of CALABARZON, Nueva Ecija, Bulacan, Marinduque, and Oriental Mindoro",
         "condition": "Cloudy skies with light rains",
         "cause": "Northeast Monsoon",
         "impact": "No significant impact"
@@ -167,8 +167,8 @@
     ],
     "change_log": [
       {
-        "time": "2026-12-28T01:30:21+08:00",
-        "entry": "Auto-check at 2026-12-28T01:30:21+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
+        "time": "2026-12-28T05:33:28+08:00",
+        "entry": "Auto-check at 2026-12-28T05:33:28+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
       }
     ]
   }
