@@ -2,10 +2,10 @@
   "meta": {
     "source": "PAGASA (auto-parsed)",
     "bulletin_title": "PAGASA Daily Weather Forecast",
-    "issued_at": "2026-12-28T04:00:00+08:00",
+    "issued_at": "2026-12-28T16:00:00+08:00",
     "valid_until": "",
     "next_update": "",
-    "generated_at": "2026-12-28T09:43:21+08:00",
+    "generated_at": "2026-12-28T16:52:21+08:00",
     "prepared_by": "Automated (fetch_pagasa.py) — verify against official PAGASA daily forecast",
     "bulletin_url": "https://www.pagasa.dost.gov.ph/tropical-cyclone/severe-weather-bulletin"
   },
@@ -47,35 +47,35 @@
   "forecast": {
     "synopsis": "Northeast Monsoon affecting Luzon. Easterlies affecting the rest of the country.",
     "regions": [
-      "Cagayan Valley, Apayao, Aurora, Quezon, and Camarines Norte",
-      "Metro Manila, rest of Cordillera Administrative Region, rest of CALABARZON, Nueva Ecija, Bulacan, Marinduque, and Oriental Mindoro",
-      "Caraga and Davao Region",
-      "The rest of Luzon",
+      "Cagayan Valley, Apayao, Aurora, and Quezon",
+      "Surigao del Norte, Surigao del Sur, and Davao Oriental",
+      "Metro Manila, rest of Cordillera Administrative Region, rest of CALABARZON, Nueva Ecija, and Bulacan",
+      "Ilocos Region and the rest of Central Luzon",
       "The rest of the country"
     ],
     "wind_outlook": [],
     "wind_hazard": "",
     "conditions": [
       {
-        "place": "Cagayan Valley, Apayao, Aurora, Quezon, and Camarines Norte",
+        "place": "Cagayan Valley, Apayao, Aurora, and Quezon",
         "condition": "Cloudy skies with rains",
         "cause": "Northeast Monsoon",
         "impact": "Possible flash floods or landslides during moderate to at times heavy rains"
       },
       {
-        "place": "Metro Manila, rest of Cordillera Administrative Region, rest of CALABARZON, Nueva Ecija, Bulacan, Marinduque, and Oriental Mindoro",
-        "condition": "Cloudy skies with light rains",
-        "cause": "Northeast Monsoon",
-        "impact": "No significant impact"
-      },
-      {
-        "place": "Caraga and Davao Region",
+        "place": "Surigao del Norte, Surigao del Sur, and Davao Oriental",
         "condition": "Cloudy skies with scattered rains and thunderstorms",
         "cause": "Easterlies",
         "impact": "Possible flash floods or landslides during moderate to at times heavy rains"
       },
       {
-        "place": "The rest of Luzon",
+        "place": "Metro Manila, rest of Cordillera Administrative Region, rest of CALABARZON, Nueva Ecija, and Bulacan",
+        "condition": "Cloudy skies with light rains",
+        "cause": "Northeast Monsoon",
+        "impact": "No significant impact"
+      },
+      {
+        "place": "Ilocos Region and the rest of Central Luzon",
         "condition": "Partly cloudy to cloudy skies with isolated light rains",
         "cause": "Northeast Monsoon",
         "impact": "No significant impact"
@@ -167,8 +167,8 @@
     ],
     "change_log": [
       {
-        "time": "2026-12-28T09:43:21+08:00",
-        "entry": "Auto-check at 2026-12-28T09:43:21+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
+        "time": "2026-12-28T16:52:21+08:00",
+        "entry": "Auto-check at 2026-12-28T16:52:21+08:00: no active tropical cyclone. Daily forecast ingested (advisory). Verify against official PAGASA daily forecast."
       }
     ]
   }
